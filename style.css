@@ -1,0 +1,93 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Main App */
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp {
+    background: #f5f7fb;
+}
+
+/* Hide Streamlit Menu & Footer */
+#MainMenu, footer, header {
+    visibility: hidden;
+}
+
+/* Main Content */
+.block-container {
+    max-width: 900px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: white;
+    border-right: 1px solid #e5e7eb;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: #2563eb !important;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1e293b !important;
+    font-weight: 700 !important;
+}
+
+h2, h3 {
+    color: #1e293b !important;
+}
+
+/* Text */
+p, label {
+    color: #475569 !important;
+}
+
+/* Text Area */
+textarea {
+    border-radius: 15px !important;
+    border: 2px solid #dbeafe !important;
+    font-size: 16px !important;
+}
+
+/* Button */
+.stButton button {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    height: 52px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.stButton button:hover {
+    background: #1d4ed8;
+}
+
+/* Metric Card */
+div[data-testid="metric-container"] {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* DataFrame */
+div[data-testid="stDataFrame"] {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+/* Divider */
+hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
